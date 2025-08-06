@@ -1,0 +1,15 @@
+[project]
+name = "analytics-requests"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "clickhouse-connect>=0.8.18",
+    "elasticsearch>=9.0.2",
+    "fastapi>=0.116.0",
+    "faststream[kafka]>=0.5.45",
+    "loguru>=0.7.3",
+    "pydantic-settings>=2.10.1",
+    "uvicorn>=0.35.0",
+]

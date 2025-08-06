@@ -1,0 +1,23 @@
+services:
+  analytics:
+    container_name: analytics_request
+    build:
+      context: .
+      dockerfile: Dockerfile
+    entrypoint: sh -c "uvicorn src.main:app --host 0.0.0.0 --reload --port 8155"
+     
+    ports:
+      - 8155:8155
+    networks:
+      - ELK
+    volumes:
+      - ./:/app
+
+
+networks:
+  ELK:
+    driver: bridge
+    external: true
+
+volumes:
+  static:
